@@ -1,0 +1,39 @@
+{
+  "routerMap": [
+    {
+      "name": "LoginPage",
+      "pageSourceFile": "src/main/ets/pages/LoginPage.ets",
+      "buildFunction": "LoginPageBuilder"
+    },
+    {
+      "name": "CountPage",
+      "pageSourceFile": "src/main/ets/pages/CountPage.ets",
+      "buildFunction": "CountPageBuilder"
+    },
+    {
+      "name": "UserListPage",
+      "pageSourceFile": "src/main/ets/pages/UserListPage.ets",
+      "buildFunction": "UserListPageBuilder"
+    },
+    {
+      "name": "ProductListPage",
+      "pageSourceFile": "src/main/ets/pages/ProductListPage.ets",
+      "buildFunction": "ProductListPageBuilder"
+    },
+    {
+      "name": "SettingsPage",
+      "pageSourceFile": "src/main/ets/pages/SettingsPage.ets",
+      "buildFunction": "SettingsPageBuilder"
+    },
+    {
+      "name": "AppRoot",
+      "pageSourceFile": "src/main/ets/pages/AppRoot.ets",
+      "buildFunction": "AppRootBuilder"
+    },
+    {
+      "name": "DataWatchPage",
+      "pageSourceFile": "src/main/ets/pages/DataWatchPage.ets",
+      "buildFunction": "DataWatchPageBuilder"
+    }
+  ]
+}
