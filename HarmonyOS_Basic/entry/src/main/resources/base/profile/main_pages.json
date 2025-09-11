@@ -1,9 +1,18 @@
 {
   "src": [
     "pages/Index",
-    "pages/LoginPage",
-    "pages/CountPage",
-    "pages/UserListPage",
-    "pages/ProductListPage"
+    "pages/components/TextComponentPage",
+    "pages/components/ImageComponentPage",
+    "pages/components/InputComponentPage",
+    "pages/components/ButtonComponentPage",
+    "pages/components/ListComponentPage",
+    "pages/components/CustomComponentPage",
+    "pages/customComponent/AppRoot",
+    "pages/customComponent/CountPage",
+    "pages/customComponent/DataWatchPage",
+    "pages/customComponent/LoginPage",
+    "pages/customComponent/ProductListPage",
+    "pages/customComponent/SettingsPage",
+    "pages/customComponent/UserListPage"
   ]
 }

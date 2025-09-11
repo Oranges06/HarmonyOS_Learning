@@ -4,18 +4,13 @@
  * 作者：橙子
  * 日期：2025/9/10
  */
-import { UserInfo } from '../model/UserInfo'
-
-@Builder
-export function AppRootBuilder() {
-  AppRoot();
-}
+import { UserInfo } from '../../model/UserInfo'
+import router from '@ohos.router'
 
 // 根组件提供数据
 @Entry
 @Component
 struct AppRoot {
-  pathInfos: NavPathStack = new NavPathStack();
   @Provide('userInfo') userInfo: UserInfo = {
     id: 1,
     age: 18,
@@ -27,18 +22,42 @@ struct AppRoot {
   @Provide('theme') currentTheme: string = 'light'
 
   build() {
-    NavDestination() {
-      Column() {
-        HeaderComponent()
-        ContentComponent()
-        FooterComponent()
+    Column() {
+      // 标题栏
+      Row() {
+        Row({ space: 2 }) {
+          Image($r('app.media.ic_arrow_left'))
+            .width(28)
+            .height(28)
+            .fillColor('#333333')
+          Text('返回')
+        }
+        .onClick(() => {
+          router.back()
+        })
+
+        Text('跨层级数据传递')
+          .fontSize(18)
+          .fontWeight(FontWeight.Bold)
+          .layoutWeight(1)
+          .textAlign(TextAlign.Center)
+
+        Text('   ').width(60) // 占位平衡
       }
-    }.width('100%')
-    .height('100%')
-    .title('跨层级数据传递')
-    .onReady((ctx: NavDestinationContext) => {
-      this.pathInfos = ctx.pathStack;
-    })
+      .width('100%')
+      .padding(16)
+      .backgroundColor('#FFFFFF')
+      .shadow({
+        radius: 4,
+        color: '#00000008',
+        offsetX: 0,
+        offsetY: 2
+      })
+
+      HeaderComponent()
+      ContentComponent()
+      FooterComponent()
+    }
   }
 }
 

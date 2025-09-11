@@ -1,9 +1,5 @@
-import { ProductInfo } from '../model/ProductInfo'
-
-@Builder
-export function ProductListPageBuilder() {
-  ProductListPage();
-}
+import { ProductInfo } from '../../model/ProductInfo'
+import router from '@ohos.router'
 
 /**
  * ProductCard.ets
@@ -14,7 +10,6 @@ export function ProductListPageBuilder() {
 @Entry
 @Component
 struct ProductListPage {
-  pathInfos: NavPathStack = new NavPathStack();
   @State productList: ProductInfo[] = [
     {
       id: 1,
@@ -57,19 +52,40 @@ struct ProductListPage {
   ]
 
   build() {
-    NavDestination() {
-      Column() {
-        // 标题栏
-        Row() {
-          Text('商品列表')
-            .fontSize(24)
-            .fontWeight(FontWeight.Bold)
-            .padding({ left: 20, top: 10, bottom: 10 })
+    Column() {
+      // 标题栏
+      Row() {
+        Row({ space: 2 }) {
+          Image($r('app.media.ic_arrow_left'))
+            .width(28)
+            .height(28)
+            .fillColor('#333333')
+          Text('返回')
         }
-        .width('100%')
-        .backgroundColor('#f8f8f8')
+        .onClick(() => {
+          router.back()
+        })
 
-        // 商品列表
+        Text('商品列表')
+          .fontSize(18)
+          .fontWeight(FontWeight.Bold)
+          .layoutWeight(1)
+          .textAlign(TextAlign.Center)
+
+        Text('   ').width(60) // 占位平衡
+      }
+      .width('100%')
+      .padding(16)
+      .backgroundColor('#FFFFFF')
+      .shadow({
+        radius: 4,
+        color: '#00000008',
+        offsetX: 0,
+        offsetY: 2
+      })
+
+      // 商品列表
+      Scroll() {
         List({ space: 10 }) {
           ForEach(this.productList, (product: ProductInfo) => {
             ListItem() {
@@ -80,15 +96,10 @@ struct ProductListPage {
         .padding({ left: 16, right: 16, top: 10 })
         .layoutWeight(1)
       }
-      .width('100%')
-      .height('100%')
-      .backgroundColor('#ffffff')
-    }.width('100%')
+    }
+    .width('100%')
     .height('100%')
-    .title('商品列表')
-    .onReady((ctx: NavDestinationContext) => {
-      this.pathInfos = ctx.pathStack;
-    })
+    .backgroundColor('#ffffff')
   }
 
   @Builder
