@@ -1,0 +1,40 @@
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg">
+  <!-- 笔记本形状 -->
+  <rect x="256" y="213" width="512" height="597" rx="68" fill="#FFFFFF" opacity="0.95" stroke="#E8F4FD" stroke-width="4"/>
+  
+  <!-- 笔记本装订线 -->
+  <rect x="239" y="213" width="34" height="597" rx="17" fill="#E8F4FD"/>
+  
+  <!-- 装订孔 -->
+  <circle cx="256" cy="300" r="8" fill="#D0E8FF"/>
+  <circle cx="256" cy="400" r="8" fill="#D0E8FF"/>
+  <circle cx="256" cy="500" r="8" fill="#D0E8FF"/>
+  <circle cx="256" cy="600" r="8" fill="#D0E8FF"/>
+  <circle cx="256" cy="700" r="8" fill="#D0E8FF"/>
+  
+  <!-- 横线 -->
+  <line x1="341" y1="341" x2="683" y2="341" stroke="#4A90E2" stroke-width="12"/>
+  <line x1="341" y1="427" x2="683" y2="427" stroke="#4A90E2" stroke-width="12"/>
+  <line x1="341" y1="512" x2="683" y2="512" stroke="#4A90E2" stroke-width="12"/>
+  <line x1="341" y1="597" x2="683" y2="597" stroke="#4A90E2" stroke-width="12"/>
+  <line x1="341" y1="683" x2="683" y2="683" stroke="#4A90E2" stroke-width="12"/>
+  
+  <!-- 笔图标 -->
+  <g transform="translate(725, 298)">
+    <!-- 笔身 -->
+    <path d="M0,0 L85,85 L68,102 L-17,17 Z" fill="#FF6B6B" stroke="#E53E3E" stroke-width="3"/>
+    <!-- 笔尖 -->
+    <path d="M68,102 L85,85 L102,102 Z" fill="#C53030"/>
+    <!-- 笔夹 -->
+    <rect x="-8" y="8" width="12" height="34" rx="6" fill="#FFD700" stroke="#F6AD55" stroke-width="2"/>
+  </g>
+  
+  <!-- 装饰元素 -->
+  <circle cx="384" cy="725" r="17" fill="#7B68EE" opacity="0.8"/>
+  <circle cx="469" cy="725" r="17" fill="#7B68EE" opacity="0.8"/>
+  <circle cx="555" cy="725" r="17" fill="#7B68EE" opacity="0.8"/>
+  <circle cx="640" cy="725" r="17" fill="#7B68EE" opacity="0.8"/>
+  
+  <!-- 阴影效果 -->
+  <rect x="256" y="810" width="512" height="8" rx="4" fill="#000000" opacity="0.1"/>
+</svg>

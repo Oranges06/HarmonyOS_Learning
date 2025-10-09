@@ -1,6 +1,10 @@
 {
   "string": [
     {
+      "name": "network_reason",
+      "value": "需要网络权限来加载头像图片"
+    },
+    {
       "name": "module_desc",
       "value": "module description"
     },
@@ -10,7 +14,27 @@
     },
     {
       "name": "EntryAbility_label",
-      "value": "label"
+      "value": "鸿蒙学习"
+    },
+    {
+      "name": "row_layout_title",
+      "value": "Row布局"
+    },
+    {
+      "name": "flex_layout_title",
+      "value": "Flex布局"
+    },
+    {
+      "name": "column_layout_title",
+      "value": "Column布局"
+    },
+    {
+      "name": "grid_layout_title",
+      "value": "Grid布局"
+    },
+    {
+      "name": "stack_layout_title",
+      "value": "Stack布局"
     }
   ]
 }

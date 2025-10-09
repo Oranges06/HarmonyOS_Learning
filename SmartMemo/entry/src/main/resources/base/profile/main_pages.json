@@ -1,0 +1,10 @@
+{
+  "src": [
+    "pages/SplashPage",
+    "pages/MainPage",
+    "pages/MemoListPage",
+    "pages/MemoDetailPage",
+    "pages/CategoryManagePage",
+    "pages/SettingsPage"
+  ]
+}

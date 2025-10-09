@@ -3,6 +3,22 @@
     {
       "name": "start_window_background",
       "value": "#FFFFFF"
+    },
+    {
+      "name": "back_color",
+      "value": "#ff75ccf6"
+    },
+    {
+      "name": "back_red",
+      "value": "#f08"
+    },
+    {
+      "name": "font_color",
+      "value": "#ff434343"
+    },
+    {
+      "name": "back_grey",
+      "value": "#ffeeeeee"
     }
   ]
 }
