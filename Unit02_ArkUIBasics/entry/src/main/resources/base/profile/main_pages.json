@@ -1,0 +1,24 @@
+{
+  "src": [
+    "pages/Index",
+    "pages/TextPage",
+    "pages/ButtonPage",
+    "pages/ImagePage",
+    "pages/TextInputPage",
+    "pages/BasicListPage",
+    "pages/InteractiveListPage",
+    "pages/ScrollPage",
+    "pages/ComplexStatePage",
+    "pages/StudentListPage",
+    "pages/UserSettingsPage",
+    "pages/ClickEventPage",
+    "pages/TouchEventPage",
+    "pages/GestureEventPage",
+    "pages/FocusEventPage",
+    "pages/ScrollEventPage",
+    "pages/BasicTwoWayBindingPage",
+    "pages/FormValidationPage",
+    "pages/DataDrivenUIPage",
+    "pages/SchoolPage"
+  ]
+}

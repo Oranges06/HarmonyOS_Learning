@@ -1,0 +1,17 @@
+<svg width="60" height="60" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="60" height="60" rx="12" fill="#27AE60"/>
+<circle cx="20" cy="30" r="8" fill="white"/>
+<circle cx="40" cy="30" r="8" fill="white"/>
+<path d="M28 25L32 25" stroke="#27AE60" stroke-width="2" marker-end="url(#arrow1)"/>
+<path d="M32 35L28 35" stroke="#27AE60" stroke-width="2" marker-end="url(#arrow2)"/>
+<text x="20" y="34" text-anchor="middle" fill="#27AE60" font-size="8">UI</text>
+<text x="40" y="34" text-anchor="middle" fill="#27AE60" font-size="8">$</text>
+<defs>
+<marker id="arrow1" markerWidth="6" markerHeight="4" refX="5" refY="2" orient="auto">
+<polygon points="0 0, 6 2, 0 4" fill="#27AE60"/>
+</marker>
+<marker id="arrow2" markerWidth="6" markerHeight="4" refX="5" refY="2" orient="auto">
+<polygon points="0 0, 6 2, 0 4" fill="#27AE60"/>
+</marker>
+</defs>
+</svg>

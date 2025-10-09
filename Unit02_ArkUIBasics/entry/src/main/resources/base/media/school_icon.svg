@@ -1,0 +1,22 @@
+<svg width="60" height="60" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- 背景圆角矩形 -->
+  <rect width="60" height="60" rx="12" fill="#2196F3"/>
+  
+  <!-- 学校建筑轮廓 -->
+  <rect x="18" y="25" width="24" height="15" fill="#FFC107" stroke="#333" stroke-width="1"/>
+  <rect x="20" y="20" width="20" height="5" fill="#FF9800" stroke="#333" stroke-width="1"/>
+  <rect x="25" y="15" width="10" height="5" fill="#FF5722" stroke="#333" stroke-width="1"/>
+  
+  <!-- 窗户 -->
+  <rect x="22" y="28" width="4" height="4" fill="#4FC3F7"/>
+  <rect x="34" y="28" width="4" height="4" fill="#4FC3F7"/>
+  <rect x="22" y="34" width="4" height="4" fill="#4FC3F7"/>
+  <rect x="34" y="34" width="4" height="4" fill="#4FC3F7"/>
+  
+  <!-- 门 -->
+  <rect x="28" y="30" width="4" height="10" fill="#795548"/>
+  
+  <!-- 个人中心图标 -->
+  <circle cx="45" cy="20" r="3" fill="#FFFFFF"/>
+  <path d="M42 25C42 25 43 27 45 27C47 27 48 25 48 25" stroke="#FFFFFF" stroke-width="1.5" fill="none"/>
+</svg>
