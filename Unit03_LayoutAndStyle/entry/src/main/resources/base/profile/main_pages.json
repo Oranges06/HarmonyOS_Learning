@@ -1,0 +1,19 @@
+{
+  "src": [
+    "pages/Index",
+    "pages/DemoPage",
+    "pages/ColumnLayoutExample",
+    "pages/RowLayoutExample",
+    "pages/StackLayoutExample",
+    "pages/StackSample",
+    "pages/FlexLayoutExample",
+    "pages/ResponsiveFlexExample",
+    "pages/BasicGridExample",
+    "pages/IrregularGridExample",
+    "pages/ResponsiveGridExample",
+    "pages/StyleSystemExample",
+    "pages/StudentInfo",
+    "pages/ClassroomAssistant",
+    "pages/WeatherApp"
+  ]
+}
